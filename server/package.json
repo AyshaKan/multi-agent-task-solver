@@ -1,0 +1,22 @@
+{
+  "name": "multi-agent-server-python",
+  "version": "1.0.0",
+  "description": "Python FastAPI backend for Multi-Agent Task Solver",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py",
+    "dev": "uvicorn main:socket_app --host 0.0.0.0 --port 3001 --reload",
+    "install": "pip install -r requirements.txt"
+  },
+  "keywords": ["python", "fastapi", "websockets", "multi-agent"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fastapi": "^0.104.1",
+    "uvicorn": "^0.24.0",
+    "websockets": "^12.0",
+    "python-socketio": "^5.10.0",
+    "python-multipart": "^0.0.6",
+    "pydantic": "^2.5.0"
+  }
+}
